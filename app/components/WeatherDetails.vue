@@ -86,14 +86,9 @@ const precipitationLabel = computed(() =>
   position: relative;
   padding: 28px 32px;
   border-radius: $border-radius;
-  background: $card-white;
-  box-shadow: $shadow-card;
+  background: var(--color-card-bg);
+  box-shadow: var(--shadow-card);
   overflow: hidden;
-
-  :global(body.theme-dark) & {
-    background: $dark-card-bg;
-    box-shadow: $dark-shadow;
-  }
 
   @include mobile {
     padding: 24px;
@@ -106,12 +101,8 @@ const precipitationLabel = computed(() =>
     width: 360px;
     max-width: 62%;
     object-fit: contain;
-    opacity: 0.75;
+    opacity: var(--color-cloud-bg-opacity);
     pointer-events: none;
-
-    :global(body.theme-dark) & {
-      opacity: 0.25;
-    }
   }
 
   &__list {
@@ -135,12 +126,8 @@ const precipitationLabel = computed(() =>
     width: 44px;
     height: 44px;
     border-radius: 50%;
-    background: $icon-circle-bg;
+    background: var(--color-icon-circle-bg);
     flex-shrink: 0;
-
-    :global(body.theme-dark) & {
-      background: rgba($dark-accent, 0.12);
-    }
 
     .weather-details__icon {
       width: 20px;
@@ -156,21 +143,13 @@ const precipitationLabel = computed(() =>
 
   &__label {
     font-size: 0.8rem;
-    color: $text-secondary;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
+    color: var(--color-text-secondary);
   }
 
   &__value {
     font-size: 0.95rem;
     font-weight: 500;
-    color: $text-primary;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-primary;
-    }
+    color: var(--color-text-primary);
   }
 }
 </style>

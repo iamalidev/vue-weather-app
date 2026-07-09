@@ -52,14 +52,9 @@ async function handleSearch() {
     border-radius: 20px;
     font-size: 0.875rem;
     font-weight: 500;
-    color: $text-primary;
-    background: $btn-city-bg;
+    color: var(--color-text-primary);
+    background: var(--color-btn-city-bg);
     transition: opacity $transition;
-
-    :global(body.theme-dark) & {
-      background: rgba($dark-accent, 0.15);
-      color: $dark-text-primary;
-    }
 
     &:hover {
       opacity: 0.85;
@@ -82,18 +77,15 @@ async function handleSearch() {
     max-width: 420px;
     padding: 32px;
     border-radius: $border-radius;
-    background: $card-white;
+    background: var(--color-card-bg);
     box-shadow: 0 16px 48px rgba(0, 0, 0, 0.15);
-
-    :global(body.theme-dark) & {
-      background: $dark-card-bg;
-    }
   }
 
   &__title {
     font-size: 1.125rem;
     font-weight: 600;
     margin-bottom: 20px;
+    color: var(--color-text-primary);
   }
 
   &__form {
@@ -107,16 +99,11 @@ async function handleSearch() {
     padding: 14px 16px;
     border-radius: $border-radius-sm;
     font-size: 0.95rem;
-    background: $bg-page;
-    color: $text-primary;
-
-    :global(body.theme-dark) & {
-      background: $dark-bg;
-      color: $dark-text-primary;
-    }
+    background: var(--color-input-bg);
+    color: var(--color-text-primary);
 
     &::placeholder {
-      color: $text-secondary;
+      color: var(--color-text-secondary);
     }
   }
 
@@ -126,7 +113,7 @@ async function handleSearch() {
     font-size: 0.95rem;
     font-weight: 600;
     color: #fff;
-    background: $primary-blue;
+    background: var(--color-accent);
 
     &:disabled {
       opacity: 0.5;
@@ -138,11 +125,11 @@ async function handleSearch() {
     width: 100%;
     padding: 12px;
     font-size: 0.875rem;
-    color: $text-secondary;
+    color: var(--color-text-secondary);
     text-align: center;
 
     &:hover {
-      color: $text-primary;
+      color: var(--color-text-primary);
     }
   }
 }

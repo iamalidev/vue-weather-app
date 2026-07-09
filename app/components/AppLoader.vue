@@ -17,24 +17,15 @@
   &__spinner {
     width: 48px;
     height: 48px;
-    border: 3px solid rgba($light-accent, 0.2);
-    border-top-color: $light-accent;
+    border: 3px solid var(--color-spinner-track);
+    border-top-color: var(--color-accent);
     border-radius: 50%;
     animation: spin 0.8s linear infinite;
-
-    :global(body.theme-dark) & {
-      border-color: rgba($dark-accent, 0.2);
-      border-top-color: $dark-accent;
-    }
   }
 
   &__text {
     font-size: 0.95rem;
-    color: $light-text-secondary;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
+    color: var(--color-text-secondary);
   }
 }
 

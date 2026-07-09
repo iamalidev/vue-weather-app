@@ -62,14 +62,9 @@ onUnmounted(() => clearInterval(timer))
   align-items: center;
   padding: 28px 32px;
   border-radius: $border-radius;
-  background: $card-white;
-  box-shadow: $shadow-card;
+  background: var(--color-card-bg);
+  box-shadow: var(--shadow-card);
   min-height: 220px;
-
-  :global(body.theme-dark) & {
-    background: $dark-card-bg;
-    box-shadow: $dark-shadow;
-  }
 
   @include mobile {
     padding: 24px;
@@ -85,12 +80,8 @@ onUnmounted(() => clearInterval(timer))
     font-size: 3.5rem;
     font-weight: 600;
     line-height: 1;
-    color: $primary-blue;
+    color: var(--color-accent);
     margin-bottom: 8px;
-
-    :global(body.theme-dark) & {
-      color: $dark-accent;
-    }
 
     @include mobile {
       font-size: 2.75rem;
@@ -101,6 +92,7 @@ onUnmounted(() => clearInterval(timer))
     font-size: 1.75rem;
     font-weight: 700;
     margin-bottom: 16px;
+    color: var(--color-text-primary);
 
     @include mobile {
       font-size: 1.4rem;
@@ -109,12 +101,8 @@ onUnmounted(() => clearInterval(timer))
 
   &__meta {
     font-size: 0.875rem;
-    color: $text-secondary;
+    color: var(--color-text-secondary);
     line-height: 1.6;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
   }
 
   &__icon-wrap {

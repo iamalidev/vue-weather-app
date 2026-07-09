@@ -50,11 +50,7 @@
     font-size: 1.125rem;
     font-weight: 700;
     letter-spacing: 0.02em;
-    color: $primary-blue;
-
-    :global(body.theme-dark) & {
-      color: $dark-accent;
-    }
+    color: var(--color-accent);
   }
 
   &__actions {

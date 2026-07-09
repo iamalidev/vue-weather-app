@@ -43,11 +43,41 @@ img {
 }
 
 body.theme-light {
-  background: $light-bg;
-  color: $light-text-primary;
+  --color-bg: #{$light-bg};
+  --color-card-bg: #{$light-card-bg};
+  --color-forecast-card-bg: #{$forecast-card-bg};
+  --color-input-bg: #{$bg-page};
+  --color-text-primary: #{$light-text-primary};
+  --color-text-secondary: #{$light-text-secondary};
+  --color-text-muted: #{$text-muted};
+  --color-accent: #{$light-accent};
+  --color-icon-circle-bg: #{$icon-circle-bg};
+  --color-btn-city-bg: #{$btn-city-bg};
+  --shadow-card: #{$shadow-card};
+  --shadow-btn: #{$shadow-btn};
+  --color-cloud-bg-opacity: 0.75;
+  --color-spinner-track: #{rgba($light-accent, 0.2)};
+
+  background: var(--color-bg);
+  color: var(--color-text-primary);
 }
 
 body.theme-dark {
-  background: $dark-bg;
-  color: $dark-text-primary;
+  --color-bg: #{$dark-bg};
+  --color-card-bg: #{$dark-card-bg};
+  --color-forecast-card-bg: #{$dark-forecast-card-bg};
+  --color-input-bg: #{$dark-bg};
+  --color-text-primary: #{$dark-text-primary};
+  --color-text-secondary: #{$dark-text-secondary};
+  --color-text-muted: #6b7785;
+  --color-accent: #{$dark-accent};
+  --color-icon-circle-bg: #{rgba($dark-accent, 0.12)};
+  --color-btn-city-bg: #{rgba($dark-accent, 0.15)};
+  --shadow-card: 0 4px 24px #{$dark-shadow};
+  --shadow-btn: 0 2px 8px #{$dark-shadow};
+  --color-cloud-bg-opacity: 0.25;
+  --color-spinner-track: #{rgba($dark-accent, 0.2)};
+
+  background: var(--color-bg);
+  color: var(--color-text-primary);
 }

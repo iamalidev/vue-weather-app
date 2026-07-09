@@ -56,13 +56,9 @@ function formatTemp(temp: number): string {
   gap: 6px;
   padding: 16px 12px;
   border-radius: $border-radius-sm;
-  background: $forecast-card-bg;
+  background: var(--color-forecast-card-bg);
   min-width: 110px;
   flex: 1;
-
-  :global(body.theme-dark) & {
-    background: $dark-forecast-card-bg;
-  }
 
   &__header {
     display: flex;
@@ -74,20 +70,12 @@ function formatTemp(temp: number): string {
   &__name {
     font-size: 0.875rem;
     font-weight: 600;
-    color: $text-primary;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-primary;
-    }
+    color: var(--color-text-primary);
   }
 
   &__date {
     font-size: 0.75rem;
-    color: $text-muted;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
+    color: var(--color-text-muted);
   }
 
   &__icon {
@@ -106,32 +94,20 @@ function formatTemp(temp: number): string {
   &__temp-max {
     font-size: 1rem;
     font-weight: 700;
-    color: $text-primary;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-primary;
-    }
+    color: var(--color-text-primary);
   }
 
   &__temp-min {
     font-size: 0.8rem;
-    color: $text-muted;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
+    color: var(--color-text-muted);
   }
 
   &__desc {
     font-size: 0.7rem;
-    color: $text-secondary;
+    color: var(--color-text-secondary);
     text-align: center;
     line-height: 1.3;
     margin-top: 2px;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
   }
 }
 </style>

@@ -45,14 +45,14 @@ defineEmits<{
     border-radius: 20px;
     font-size: 0.875rem;
     font-weight: 600;
-    color: $text-secondary;
+    color: var(--color-text-secondary);
     background: transparent;
     transition: all $transition;
 
     &--active {
       color: #fff;
-      background: $primary-blue;
-      box-shadow: $shadow-btn;
+      background: var(--color-accent);
+      box-shadow: var(--shadow-btn);
     }
   }
 
@@ -61,14 +61,9 @@ defineEmits<{
     border-radius: 20px;
     font-size: 0.875rem;
     font-weight: 500;
-    color: $text-primary;
-    background: $card-white;
-    box-shadow: $shadow-btn;
-
-    :global(body.theme-dark) & {
-      background: $dark-card-bg;
-      color: $dark-text-primary;
-    }
+    color: var(--color-text-primary);
+    background: var(--color-card-bg);
+    box-shadow: var(--shadow-btn);
 
     &:hover {
       opacity: 0.85;
@@ -80,15 +75,10 @@ defineEmits<{
     gap: 10px;
     padding: 20px;
     border-radius: $border-radius;
-    background: $card-white;
-    box-shadow: $shadow-card;
+    background: var(--color-card-bg);
+    box-shadow: var(--shadow-card);
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
-
-    :global(body.theme-dark) & {
-      background: $dark-card-bg;
-      box-shadow: $dark-shadow;
-    }
 
     @include tablet-up {
       overflow-x: visible;

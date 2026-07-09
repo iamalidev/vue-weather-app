@@ -30,13 +30,9 @@ defineEmits<{
   gap: 12px;
   padding: 32px;
   border-radius: $border-radius;
-  background: $light-card-bg;
+  background: var(--color-card-bg);
   border: 1px solid rgba(#e74c3c, 0.3);
   text-align: center;
-
-  :global(body.theme-dark) & {
-    background: $dark-card-bg;
-  }
 
   &__icon {
     width: 40px;
@@ -46,12 +42,8 @@ defineEmits<{
 
   &__text {
     font-size: 0.95rem;
-    color: $light-text-secondary;
+    color: var(--color-text-secondary);
     max-width: 400px;
-
-    :global(body.theme-dark) & {
-      color: $dark-text-secondary;
-    }
   }
 
   &__retry {
@@ -60,11 +52,7 @@ defineEmits<{
     border-radius: $border-radius-sm;
     font-weight: 600;
     color: #fff;
-    background: $light-accent;
-
-    :global(body.theme-dark) & {
-      background: $dark-accent;
-    }
+    background: var(--color-accent);
 
     &:hover {
       opacity: 0.9;
